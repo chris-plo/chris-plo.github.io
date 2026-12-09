@@ -10,6 +10,7 @@ updated: 2026-11-23
 tags:
   - life-beyond-code
 cover: /images/journal/file000000009ce881f492fdc48f1db97e83.png
+audio: /audio/2926-11-23-somewhere-between-here-and-cancun.mp3
 ---
 # Somewhere between here and Cancún
 
